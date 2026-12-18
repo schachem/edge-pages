@@ -11,7 +11,7 @@ The pages Cloudflare shows in front of my services on `schacherbauer.me`: Access
 
 ## Uploading
 
-There's no build step. Each file goes to Cloudflare exactly as it is, either in the dashboard (Zero Trust → Reusable components → Custom pages) or through the API. For Access pages, validate first with `POST /accounts/{account_id}/access/custom_pages/validate`, then update the page with `contract_version: 2`.
+There's no build step. Each file goes to Cloudflare exactly as it is, either in the dashboard (Zero Trust → Reusable components → Custom pages) or through the API. For Access pages, validate first with `POST /accounts/{account_id}/access/custom_pages/validate`, then update the page with `contract_version` set to the `version` the validator returns. Without it, Cloudflare serves the HTML as is and doesn't render Liquid.
 
 ## Template rules
 
