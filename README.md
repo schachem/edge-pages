@@ -1,4 +1,4 @@
-# schacherbauer-cloudflare-pages
+# edge-pages
 
 These are the pages Cloudflare shows in front of my services on `schacherbauer.me`: Access sign-in pages, the Access "not allowed" page and Cloudflare error pages. They aren't part of the blog. They only share its look.
 
